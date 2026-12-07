@@ -2,57 +2,103 @@
 
 <img src="https://www.colegiopatria.com/images/logo-colegio-patria-caracas.png" alt="Colegio Patria" width="110" />
 
-</div>
-
 # Colegio Patria — Sitio institucional
 
-**Plataforma web oficial de la U.E. Colegio Patria**, institución ítalo-venezolana con más de 60 años de trayectoria en Los Chorros, Caracas.
-<br>
+Sitio web oficial de la U.E. Colegio Patria, institución ítalo-venezolana con más de 60 años de trayectoria en Los Chorros, Caracas. Reúne la oferta académica, la identidad del colegio, el registro de pagos y los canales de atención en un solo lugar.
 
-[![Visitar sitio](https://img.shields.io/badge/🌐_Visitar_sitio-colegiopatria.com-0052B4?style=for-the-badge)](https://www.colegiopatria.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-@sccolegiopatria-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sccolegiopatria/?hl=es)
-[![Facebook](https://img.shields.io/badge/Facebook-Colegio_Patria-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/p/SC-Colegio-Patria-100063499273001/?locale=es_LA)
+[![Visitar sitio](https://img.shields.io/badge/Visitar_sitio-colegiopatria.com-0052B4?style=for-the-badge&logo=vercel&logoColor=white)](https://www.colegiopatria.com/)
+[![Instagram](https://img.shields.io/badge/Instagram-@sccolegiopatria-0052B4?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sccolegiopatria/)
+[![Facebook](https://img.shields.io/badge/Facebook-Colegio_Patria-0052B4?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/p/SC-Colegio-Patria-100063499273001/)
 
----
+![React](https://img.shields.io/badge/React_19-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Router](https://img.shields.io/badge/React_Router_7-0D233A?style=for-the-badge&logo=reactrouter&logoColor=F44250)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-0D233A?style=for-the-badge&logo=vite&logoColor=A78BFA)
 
-<div align="center">
-  <img src="./assets/inicio.png" alt="Página de inicio" width="100%" />
+<br />
+
+<img src="./assets/inicio.png" alt="Página de inicio" width="720" />
+
 </div>
 
----
+## Acerca del proyecto
 
-## Tecnologías Implementadas
+El sitio permite a los representantes consultar la información de cada nivel, conocer la historia y los valores de la institución y reportar sus pagos sin acudir a la oficina. Está diseñado primero para el teléfono y se adapta a tableta y escritorio.
 
-| Capa / Herramienta | Tecnología |
-|---|---|
-| **Frontend** | React 19 |
-| **Build Tool** | Vite |
-| **Estilos** | Tailwind CSS 4 |
-| **Iconografía** | Lucide React / Heroicons |
+Toda la información de los niveles académicos sale de una sola fuente de datos, de modo que actualizar materias, requisitos o listas de útiles no requiere modificar cada página por separado. El sitio no utiliza servidor propio: los pagos se reportan por WhatsApp con un mensaje ya ordenado para la administración.
 
----
+El código fuente se mantiene en un repositorio privado por tratarse del sitio de una institución.
 
 ## Funcionalidades
 
-**🎓 Oferta académica por nivel**
-Rutas dinámicas (`/academia/:nivel`) para Preescolar, Primaria, Media General y Diversificado. Cada nivel muestra su descripción, materias, uniforme, requisitos de inscripción y listas de útiles descargables en PDF, todo generado desde una sola fuente de datos.
+- Página por nivel académico (Preescolar, Primaria, Bachillerato y Diversificado) con descripción, materias, uniforme, requisitos de inscripción y listas de útiles en PDF.
+- Registro de pagos: las cuentas bancarias se copian con un clic y el formulario genera un mensaje para el chat de administración por WhatsApp.
+- Sección de identidad inspirada en los aros del escudo, donde cada aro muestra la misión, la visión, los símbolos, la historia o los valores, junto con un portal de himnos con sus letras.
+- Portal de atención con mapa, datos de contacto, horario, preguntas frecuentes y un botón de WhatsApp presente en todo el sitio.
+- Páginas preparadas para buscadores, con un archivo HTML por ruta y mapa del sitio generados al compilar.
 
-**💳 Registro de pagos vía WhatsApp**
-Las cuentas bancarias del colegio se copian con un clic. El representante llena un formulario (alumno, cédula, banco, referencia) y el sistema arma un mensaje estructurado que abre directamente el chat de administración. Así el colegio recibe los pagos ordenados sin necesitar backend.
+## Capturas
 
-**🏛️ Identidad institucional**
-Una sección interactiva inspirada en los aros olímpicos del escudo: cada aro despliega un pilar del colegio (Misión, Visión, Símbolos, Historia y Valores). También incluye un portal de himnos (Nacional, Italia, Estado Miranda, del Colegio y del Preescolar) con las letras desplegables.
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/academia.png" alt="Detalle del nivel de Primaria" /></td>
+    <td width="50%"><img src="./assets/identidad.png" alt="Sección de identidad institucional" /></td>
+  </tr>
+  <tr>
+    <td align="center">Detalle de un nivel académico</td>
+    <td align="center">Identidad institucional</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/pagos.png" alt="Cuentas escolares y registro de pago" /></td>
+    <td width="50%"><img src="./assets/contacto.png" alt="Portal de atención con datos de contacto" /></td>
+  </tr>
+  <tr>
+    <td align="center">Cuentas escolares y registro de pago</td>
+    <td align="center">Portal de atención</td>
+  </tr>
+</table>
 
-**📍 Portal de atención**
-Mapa de Google integrado, tarjetas de contacto, horario, preguntas frecuentes en acordeón y un botón flotante de WhatsApp en todo el sitio. El CTA de admisiones saluda según la hora del día ("Buenos días / tardes / noches").
+## Tecnologías
 
-**✨ Experiencia**
-Contadores animados que arrancan al entrar en pantalla (`IntersectionObserver`), carruseles de fotos de la vida escolar con pausa al pasar el mouse, navegación con scroll al inicio en cada ruta y diseño pensado primero para móvil.
+| Tecnología | Uso |
+|---|---|
+| React 19 | Construcción de la interfaz por componentes |
+| React Router 7 | Navegación entre secciones y rutas por nivel académico |
+| Tailwind CSS 4 | Estilos y diseño adaptable |
+| Vite | Entorno de desarrollo y compilación |
 
----
+## Estructura del proyecto
 
-<div>
+```
+colegio_patria/
+├── public/
+│   ├── images/              Fotografías de la vida escolar y logo
+│   ├── pdf/                 Planilla de inscripción y listas de útiles
+│   └── robots.txt
+├── scripts/
+│   └── seo-pages.mjs        Genera una página HTML por ruta y el mapa del sitio
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx       Barra de navegación
+│   │   ├── Hero.jsx         Portada de la página de inicio
+│   │   ├── About.jsx        Servicios, niveles y actividades extracurriculares
+│   │   ├── AcademicLevelDetail.jsx  Página de cada nivel académico
+│   │   ├── Mission.jsx      Identidad institucional con los aros del escudo
+│   │   ├── Hymns.jsx        Portal de himnos
+│   │   ├── Payments.jsx     Cuentas bancarias y registro de pago
+│   │   ├── Contact.jsx      Mapa, contacto y preguntas frecuentes
+│   │   ├── WhatsAppFAB.jsx  Botón flotante de WhatsApp
+│   │   └── Footer.jsx       Pie de página
+│   ├── App.jsx              Rutas y datos de los niveles académicos
+│   ├── seoRoutes.js         Título y descripción de cada ruta para buscadores
+│   └── main.jsx             Punto de entrada de la aplicación
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-Desarrollado por **[Sneider Araque](https://github.com/Sneider22)**
+## Autor
 
-</div>
+Desarrollado por **Sneider Araque**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
