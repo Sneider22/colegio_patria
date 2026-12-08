@@ -6,14 +6,14 @@
 
 Sitio web oficial de la U.E. Colegio Patria, institución ítalo-venezolana con más de 60 años de trayectoria en Los Chorros, Caracas. Reúne la oferta académica, la identidad del colegio, el registro de pagos y los canales de atención en un solo lugar.
 
-[![Visitar sitio](https://img.shields.io/badge/Visitar_sitio-colegiopatria.com-0052B4?style=for-the-badge&logo=vercel&logoColor=white)](https://www.colegiopatria.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-@sccolegiopatria-0052B4?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sccolegiopatria/)
-[![Facebook](https://img.shields.io/badge/Facebook-Colegio_Patria-0052B4?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/p/SC-Colegio-Patria-100063499273001/)
+[![Visitar sitio](docs/badges/visitar-sitio-colegiopatria-com.svg)](https://www.colegiopatria.com/)
+[![Instagram](docs/badges/instagram-sccolegiopatria.svg)](https://www.instagram.com/sccolegiopatria/)
+[![Facebook](docs/badges/facebook-colegio-patria.svg)](https://www.facebook.com/p/SC-Colegio-Patria-100063499273001/)
 
-![React](https://img.shields.io/badge/React_19-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React_Router_7-0D233A?style=for-the-badge&logo=reactrouter&logoColor=F44250)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Vite](https://img.shields.io/badge/Vite-0D233A?style=for-the-badge&logo=vite&logoColor=A78BFA)
+![React](docs/badges/react-19.svg)
+![React Router](docs/badges/react-router-7.svg)
+![Tailwind CSS](docs/badges/tailwind-css-4.svg)
+![Vite](docs/badges/vite.svg)
 
 <br />
 
@@ -101,4 +101,4 @@ colegio_patria/
 
 Desarrollado por **Sneider Araque**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
